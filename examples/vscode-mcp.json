@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "jigwell-key",
+      "description": "JigWell API key (from your dashboard on jigwell.site)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "jigwell": {
+      "type": "http",
+      "url": "https://jigwell.site/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:jigwell-key}"
+      }
+    }
+  }
+}

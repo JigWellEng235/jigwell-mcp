@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "site.jigwell/jigwell",
+  "description": "Offline-first scientific and field tools for AI assistants: navigation, weather, geology, biology.",
+  "version": "0.29.0",
+  "websiteUrl": "https://jigwell.site",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jigwell.site/mcp"
+    }
+  ]
+}
