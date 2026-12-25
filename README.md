@@ -1,6 +1,6 @@
 # JigWell MCP server
 
-**81 science and field tools for AI apps, at one address: `https://jigwell.site/mcp`**
+**82 science and field tools for AI apps, at one address: `https://jigwell.site/mcp`**
 
 JigWell gives Claude, ChatGPT, Cursor, VS Code and other apps that support the Model Context Protocol (MCP) tools
 for the questions that come up in the field and the lab. When does the sun set here? How far away did that lightning
@@ -23,16 +23,17 @@ This repository holds the connection details, examples and the registry entry. T
 | Cursor and other apps with an `mcp.json` | See [examples/mcp.json](examples/mcp.json) |
 | VS Code | Copy [examples/vscode-mcp.json](examples/vscode-mcp.json) to `.vscode/mcp.json`. VS Code asks for your key when it starts the server. |
 
-**A shorter tool list.** The full list of 81 tools takes up room in the model's context. Connect to
+**A shorter tool list.** The full list of 82 tools takes up room in the model's context. Connect to
 `https://jigwell.site/mcp?profile=core` to list only the 30 or so tools used most across the sciences. Every other
 tool can still be called by name.
 
 ## Tools
 
-81 tools across 10 categories. Each tool's description ends with its price.
+82 tools across 10 categories. Each tool's description ends with its price.
 
-- **Navigation & sky (14):** `celestial_fix`, `compass`, `constellation_info`, `convert_coordinates`, `geo_distance`,
-  `horizon_distance`, `map_points`, `map_scale`, `moon`, `place_info`, `planet_info`, `position_fix`, `star`, `sun`
+- **Navigation & sky (15):** `celestial_fix`, `compass`, `constellation_info`, `convert_coordinates`, `geo_distance`,
+  `horizon_distance`, `map_points`, `map_scale`, `moon`, `place_info`, `planet_info`, `position_fix`, `star`, `sun`,
+  `tide_times`
 - **Math & statistics (11):** `calculus`, `evaluate_math`, `fit_curve`, `logic`, `matrix_calculator`,
   `number_toolkit`, `plot`, `polynomial`, `probability`, `solve_equation`, `statistics`
 - **Data & files (10):** `analyze_data`, `color_info`, `estimate_tool_context_cost`, `field_report`, `generate_ids`,
@@ -65,7 +66,7 @@ The [catalog on jigwell.site](https://jigwell.site) describes each tool, with an
 
 ## Pricing
 
-Most tools cost 1 to 3 credits a call, about 1 to 2 cents. `account_balance` is free.
+Most tools cost 1 to 3 credits a call, about 0.6 to 3 cents. `account_balance` is free.
 
 | Pack | Price | Per credit |
 |---|---|---|
@@ -81,7 +82,7 @@ The same tools run in the free JigWell app for Windows, with no internet, no acc
 [jigwell.site/download](https://jigwell.site/download).
 
 - **JigWell ML** adds species and subject suggestions from photos and recordings, worked out on your own computer.
-  It is free for 7 days, then $20 once.
+  It is free for 7 days, then $15 once.
 - **JigWell Scope** for Android keeps a field log that a team can sync between devices without the internet:
   [jigwell.site/download#scope](https://jigwell.site/download#scope).
 
